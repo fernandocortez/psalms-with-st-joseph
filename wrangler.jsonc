@@ -1,0 +1,21 @@
+{
+  "name": "psalms-with-st-joseph",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "psalms",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Every minute; the handler sends reminders whose local time just passed.
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": {
+    "VAPID_PUBLIC_KEY": "REPLACE_WITH_PUBLIC_KEY",
+    "VAPID_SUBJECT": "mailto:you@example.com"
+  }
+  // Secret: run `npx wrangler secret put VAPID_PRIVATE_KEY`
+}
