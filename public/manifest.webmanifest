@@ -1,0 +1,20 @@
+{
+  "name": "Psalms with St. Joseph",
+  "short_name": "St. Joseph Psalms",
+  "description": "Daily Psalm notifications following in the footsteps of St. Joseph",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

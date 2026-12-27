@@ -1,0 +1,56 @@
+import type { Messages } from './en';
+
+export const es: Messages = {
+  appTitle: 'Siguiendo los pasos de San José',
+  appSubtitle: 'Salmos para guiar el día',
+  navHome: 'Inicio',
+  navSettings: 'Configuración',
+  aboutHeading: 'Acerca de esta devoción',
+  aboutIntro:
+    'Recibe recordatorios diarios para rezar cuatro Salmos a lo largo del día, siguiendo los pasos de San José.',
+  aboutHowItWorksHeading: 'Cómo funciona',
+  aboutHowItWorksItems: [
+    'Cuatro Salmos diarios guían tu día: mañana (9:00 AM), mediodía (12:00 PM), tarde (3:00 PM) y noche (9:00 PM).',
+    'Personaliza la hora exacta de cada Salmo o desactiva cualquier recordatorio de forma individual.',
+    'Toda la configuración de notificaciones se guarda por dispositivo, sin necesidad de crear una cuenta.',
+  ],
+  aboutPsalmsHeading: 'Los cuatro Salmos',
+  aboutConfigureCta: 'Configurar notificaciones',
+  settingsPageTitle: 'Configuración de notificaciones',
+  languageLabel: 'Idioma',
+  notificationsHeading: 'Notificaciones en este dispositivo',
+  notificationsDescription:
+    'La configuración se guarda solo en este dispositivo, sin crear cuenta.',
+  notificationsStatusChecking: 'Verificando estado de notificaciones...',
+  notificationsUnsupported:
+    'Las notificaciones push no son compatibles con este navegador.',
+  notificationsIosInstallHeading: 'Instala en iPhone / iPad para activar notificaciones',
+  notificationsIosInstallSteps: [
+    'Toca el botón Compartir en Safari.',
+    'Selecciona "Añadir a pantalla de inicio".',
+    'Abre la aplicación desde tu pantalla de inicio y toca "Activar notificaciones".',
+  ],
+  notificationsBlocked:
+    'Las notificaciones están bloqueadas en la configuración del navegador. Permite las notificaciones para este sitio para recibir los salmos diarios.',
+  notificationsDisabled: 'Las notificaciones aún no están activadas en este dispositivo.',
+  notificationsEnabled: 'Las notificaciones están activadas en este dispositivo.',
+  enableNotificationsButton: 'Activar notificaciones',
+  disableNotificationsButton: 'Desactivar notificaciones',
+  sendTestButton: 'Enviar notificación de prueba',
+  testNotificationTitle: 'Prueba — Salmos con San José',
+  testNotificationBody: 'Las notificaciones funcionan en este dispositivo.',
+  testSentSuccess: 'Notificación de prueba enviada.',
+  testSentError: 'No se pudo enviar la notificación de prueba.',
+  schedulesHeading: 'Recordatorios diarios de los Salmos',
+  enableCheckboxLabel: 'Activado',
+  timeInputLabel: 'Hora',
+  readPsalmLink: 'Leer Salmo',
+  savedStatus: 'Guardado',
+  disabledStatus: 'Desactivado',
+  timezoneLabel: 'Zona horaria',
+  timezoneUpdateButton: 'Actualizar zona horaria',
+  backToHome: 'Volver al inicio',
+  allPsalmsNav: 'Salmos',
+  psalmNotFound: 'Salmo no encontrado.',
+  invalidInput: 'Entrada no válida.',
+};

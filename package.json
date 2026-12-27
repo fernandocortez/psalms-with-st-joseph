@@ -1,0 +1,26 @@
+{
+  "name": "psalms-with-st-joseph",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --test-scheduled",
+    "dev:https": "wrangler dev --local-protocol https --ip 0.0.0.0 --port 8787 --test-scheduled",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "db:migrate:local": "wrangler d1 migrations apply psalms_db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply psalms_db --remote",
+    "vapid:generate": "node scripts/generate-vapid.mjs",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "@block65/webcrypto-web-push": "^2.0.0",
+    "hono": "^5.0.3"
+  },
+  "devDependencies": {
+    "htmx.org": "^2.0.11",
+    "typescript": "^5.9.0",
+    "wrangler": "^4.176.0"
+  }
+}
