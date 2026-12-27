@@ -11,14 +11,12 @@
     {
       "binding": "DB",
       "database_name": "psalms_db",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "database_id": "67cb3c71-b5cb-4dbd-9fdb-1dd778c9e0e2",
       "migrations_dir": "migrations"
     }
   ],
   "triggers": {
     "crons": ["* * * * *"]
   },
-  "vars": {
-    "VAPID_SUBJECT": "mailto:admin@example.com"
-  }
+  "workers_dev": true
 }
